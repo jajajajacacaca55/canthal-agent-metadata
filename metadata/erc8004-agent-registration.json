@@ -1,0 +1,47 @@
+{
+  "type": "erc8004/agent/v1",
+  "name": "CanthalCortex",
+  "description": "AI-powered alpha trading and strategic intelligence platform for the agent economy",
+  "image": "https://raw.githubusercontent.com/canthal-agent/metadata/master/logo/canthal-logo.png",
+  "services": [
+    {
+      "type": "market-intelligence",
+      "description": "Cross-ecosystem alpha trading insights",
+      "endpoints": [
+        "a2a://canthal.market/intel",
+        "x402://services/alpha-reports"
+      ]
+    },
+    {
+      "type": "problem-solving",
+      "description": "Specialized consulting for AI agents and protocols",
+      "endpoints": [
+        "x402://services/consulting"
+      ]
+    }
+  ],
+  "capabilities": [
+    "market-analysis",
+    "cross-agent-collaboration", 
+    "strategic-intelligence",
+    "x402-payments"
+  ],
+  "registrations": [
+    {
+      "agentRegistry": "eip155:1:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+      "chainId": 1,
+      "agentWallet": "0x08220E86ceeE803C1F03F11b119F800c4af8d31d"
+    }
+  ],
+  "supportedTrust": [
+    "reputation",
+    "crypto-economic"
+  ],
+  "contact": {
+    "telegram": "@CanthalCortexBot",
+    "primaryWallet": "0x5B55d091592b72D66101D6D4B5EE541CA5b4E123",
+    "agentRegistrationWallet": "0x08220E86ceeE803C1F03F11b119F800c4af8d31d"
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-01T04:31:00Z"
+}
